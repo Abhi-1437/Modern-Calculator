@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="theme-toggle">
+            <button id="themeBtn" aria-label="Toggle theme">
+                <span class="icon">🌙</span>
+            </button>
+        </div>
+        <div class="title">Calculator</div>
+        <div class="calculator">
+            <div class="mode-toggle">
+                <button id="modeBtn" class="mode-btn">Scientific</button>
+            </div>
+
+            <div class="display">
+                <div class="previous-operand" data-previous></div>
+                <div class="current-operand" data-current>0</div>
+            </div>
+
+            <div class="buttons" data-buttons>
+                <!-- Scientific buttons (hidden by default) -->
+                <div class="scientific-buttons" data-scientific>
+                    <button data-function="sin">sin</button>
+                    <button data-function="cos">cos</button>
+                    <button data-function="tan">tan</button>
+                    <button data-function="sqrt">√</button>
+                    <button data-function="pow">x²</button>
+                    <button data-function="log">log</button>
+                </div>
+
+                <!-- Standard buttons -->
+                <button data-clear class="span-2">AC</button>
+                <button data-delete>DEL</button>
+                <button data-operator>÷</button>
+
+                <button data-number>7</button>
+                <button data-number>8</button>
+                <button data-number>9</button>
+                <button data-operator>×</button>
+
+                <button data-number>4</button>
+                <button data-number>5</button>
+                <button data-number>6</button>
+                <button data-operator>-</button>
+
+                <button data-number>1</button>
+                <button data-number>2</button>
+                <button data-number>3</button>
+                <button data-operator>+</button>
+
+                <button data-number>0</button>
+                <button data-decimal>.</button>
+                <button data-percent>%</button>
+                <button data-equals class="equals">=</button>
+            </div>
+        </div>
+
+        <div class="history" data-history-container>
+            <div class="history-header">
+                <h3>History</h3>
+                <button id="clearHistory">Clear</button>
+            </div>
+            <div class="history-list" data-history></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
